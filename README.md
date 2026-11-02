@@ -15,12 +15,3 @@ Responsive Design — Works smoothly on desktop and mobile.
 
 Dark Theme UI — Sleek and modern look.
 
-📂 Project Structure
-project-folder/
- ├── app.py          # Flask backend
- ├── templates/
- │    ├── index.html # Main UI for text input and summary display
- │    ├── layout.html # Base layout
- ├── static/
- │    ├── style.css  # Styling
- │    ├── main.js    # Frontend JS logic
